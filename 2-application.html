@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name=""viewort" content="width=device-width,initial-scale=1.0">
+        <title>Forms</title>
+    </head>
+    <body>
+        <div style="width:300px;height:500px;border:1.5px dotted black;margin: 0 auto;">
+            <div style="width:250px;height:50px;background-color:lightblue;border: 1px dotted black;margin: 0 auto; text-align: center;">
+                 <h2> Job Application Form</h2>
+            </div>
+            <div style="padding-top: 10px;">
+            <form acrion="" method="post">
+                 <lable for="name">Name:</lable>
+                 <input type="text" id="name" name="name" placeholder="Enter your Name" required>
+                 <br>
+                 <lable for="Email">Email:</lable>
+                 <input type="email" id="Email" name="Email" placeholder="Enter your Email" required>
+                 <br>
+                 <lable for="Phone">Phone:</lable>
+                 <input type="tel" id="Phone" name="Phone" placeholder="Enter your Number"required>
+                 <br>
+                 <hr>
+                 <lable for="Gender">Gender:</lable>
+                 <input type="radio" id="Male" name="Gender" value="male">
+                 <lable for="male">male</lable>
+                 <input type="radio" id="female" name="Gender" value="female">
+                 <lable for="female">female</lable>
+                 <input type="radio" id="Others" name="Gender" value="others">
+                 <lable for="Others">Others</lable>
+                 <hr>
+                 <lable for="Country">Country:</lable>
+                 <select id="country" name="country">
+                    <option value="U.S.A">U.S.A</option>
+                    <option value="Italy">Italy</option>
+                    <option value="Japan">Japan</option>
+                    <option value="India">India</option>
+                 </select>
+                 <hr>
+                 <lable for="Skills">Skills:</lable><br>
+                 <input type="checkbox" id="Python" name="Python" value="Python">
+                 <lable for="Python">Python</lable><br>
+                 <input type="checkbox" id="Java" name="Java" value="Java">
+                 <lable for="Java">Java   </lable><br>
+                 <input type="checkbox" id="UI/UX" name="UI/UX" value="UI/UX">
+                 <lable for="UI/UX">UI/UX</lable><br>
+                 <hr>
+                 <lable for="message">Message:</lable>
+                 <textarea id="message" rows="5" cols="25" maxlength="300"></textarea>
+            </form>
+            </div>
+        </div>
+    </body>
+</html>
